@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ЗооМир — Всё для ваших питомцев</title>
+  <style>
+    /* Общие стили */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f8f0;
+      color: #2e4a2e;
+      line-height: 1.6;
+    }
+
+    /* Шапка */
+    header {
+      background-color: #2e7d32; /* Тёмно-зелёный */
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Основной контент */
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #1b5e20; /* Ещё более тёмный зелёный */
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      background-color: #e8f5e9; /* Очень светлый зелёный фон */
+    }
+
+    .product-info {
+      padding: 1rem;
+    }
+
+    .product-info h3 {
+      color: #2e7d32;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-info p {
+      color: #4caf50; /* Свежий зелёный */
+      font-weight: bold;
+    }
+
+    /* Подвал */
+    footer {
+      background-color: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    /* Адаптивность */
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav {
+        margin-top: 1rem;
+      }
+
+      nav a {
+        margin: 0 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">ЗооМир</div>
+    <nav>
+      <a href="#">Главная</a>
+      <a href="#">Товары</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Всё для ваших любимцев</h1>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://avatars.mds.yandex.net/get-shedevrum/16905536/img_7aebbb28f42811f082a53e055feccad4/orig" alt="Корм для собак">
+        <div class="product-info">
+          <h3>Корм для собак</h3>
+          <p>от 350 ₽</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://masterpiecer-images.s3.yandex.net/92ae7698f42911f08adc629d8072f898:1" alt="Игрушки для кошек">
+        <div class="product-info">
+          <h3>Игрушки для кошек</h3>
+          <p>от 120 ₽</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://avatars.mds.yandex.net/get-shedevrum/17931171/img_ccd1decdf42911f09f7f7eebc5a86073/orig" alt="Аквариум">
+        <div class="product-info">
+          <h3>Аквариум</h3>
+          <p>от 2500 ₽</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://avatars.mds.yandex.net/get-shedevrum/18801073/img_09b571f8f42a11f0915412816593a280/orig" alt="Клетки для птиц">
+        <div class="product-info">
+          <h3>Клетки для птиц</h3>
+          <p>от 800 ₽</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 ЗооМир. Все права защищены.</p>
+  </footer>
+
+</body>
+</html>
